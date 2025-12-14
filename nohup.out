@@ -1,0 +1,124 @@
+python: can't open file '/Users/work/ozon_price/ozon_price.py': [Errno 2] No such file or directory
+/Users/work/miniconda3/lib/python3.13/multiprocessing/resource_tracker.py:301: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown: {'/mp-symh_m8r'}
+  warnings.warn(
+/Users/work/miniconda3/lib/python3.13/multiprocessing/resource_tracker.py:301: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown: {'/mp-wa1qmcbh'}
+  warnings.warn(
+/Users/work/miniconda3/lib/python3.13/multiprocessing/resource_tracker.py:301: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown: {'/mp-1z1pmahm'}
+  warnings.warn(
+/Users/work/miniconda3/lib/python3.13/multiprocessing/resource_tracker.py:301: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown: {'/mp-qlzyefyv'}
+  warnings.warn(
+/Users/work/miniconda3/lib/python3.13/multiprocessing/resource_tracker.py:301: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown: {'/mp-eymiro_5'}
+  warnings.warn(
+/Users/work/miniconda3/lib/python3.13/multiprocessing/resource_tracker.py:301: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown: {'/mp-7wyeoqo9'}
+  warnings.warn(
+/Users/work/miniconda3/lib/python3.13/multiprocessing/resource_tracker.py:301: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown: {'/mp-cod7xthp'}
+  warnings.warn(
+Traceback (most recent call last):
+  File "/Users/work/ozon_price/test_price.py", line 152, in <module>
+    driver = create_driver()
+  File "/Users/work/ozon_price/test_price.py", line 53, in create_driver
+    proxy = random.choice(PROXIES)
+                          ^^^^^^^
+NameError: name 'PROXIES' is not defined
+Traceback (most recent call last):
+  File "/Users/work/ozon_price/test_price.py", line 152, in <module>
+    driver = create_driver()
+  File "/Users/work/ozon_price/test_price.py", line 53, in create_driver
+    proxy = random.choice(PROXIES)
+                          ^^^^^^^
+NameError: name 'PROXIES' is not defined
+/Users/work/miniconda3/lib/python3.13/multiprocessing/resource_tracker.py:301: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown: {'/mp-d6hadxvj'}
+  warnings.warn(
+/Users/work/miniconda3/lib/python3.13/multiprocessing/resource_tracker.py:301: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown: {'/mp-zae7ho53'}
+  warnings.warn(
+/Users/work/miniconda3/lib/python3.13/multiprocessing/resource_tracker.py:301: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown: {'/mp-ajuhpclj'}
+  warnings.warn(
+/Users/work/miniconda3/lib/python3.13/multiprocessing/resource_tracker.py:301: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown: {'/mp-g7wxxa6g'}
+  warnings.warn(
+/Users/work/miniconda3/lib/python3.13/multiprocessing/resource_tracker.py:301: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown: {'/mp-03w7guho'}
+  warnings.warn(
+/Users/work/miniconda3/lib/python3.13/multiprocessing/resource_tracker.py:301: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown: {'/mp-szzonm11'}
+  warnings.warn(
+/Users/work/miniconda3/lib/python3.13/multiprocessing/resource_tracker.py:301: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown: {'/mp-ngesom2q'}
+  warnings.warn(
+/Users/work/miniconda3/lib/python3.13/multiprocessing/resource_tracker.py:301: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown: {'/mp-m2u09dn7'}
+  warnings.warn(
+/Users/work/miniconda3/lib/python3.13/multiprocessing/resource_tracker.py:301: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown: {'/mp-ktkmzlds'}
+  warnings.warn(
+/Users/work/miniconda3/lib/python3.13/multiprocessing/resource_tracker.py:301: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown: {'/mp-ganpy6_z'}
+  warnings.warn(
+Traceback (most recent call last):
+  File "/Users/work/ozon_price/test_price.py", line 125, in <module>
+    logging.info(f"Найдена цена через XPath: {price_tag.text}")
+    ^^^^^^^^^^^^
+  File "/Users/work/ozon_price/test_price.py", line 101, in check_products
+  File "/Users/work/ozon_price/test_price.py", line 47, in get_price
+    json.dump(prices, f, ensure_ascii=False, indent=2)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/work/miniconda3/lib/python3.13/site-packages/undetected_chromedriver/__init__.py", line 466, in __init__
+    super(Chrome, self).__init__(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        service=service,
+        ^^^^^^^^^^^^^^^^
+        options=options,
+        ^^^^^^^^^^^^^^^^
+        keep_alive=keep_alive,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/work/miniconda3/lib/python3.13/site-packages/selenium/webdriver/chrome/webdriver.py", line 45, in __init__
+    super().__init__(
+    ~~~~~~~~~~~~~~~~^
+        browser_name=DesiredCapabilities.CHROME["browserName"],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+        keep_alive=keep_alive,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/work/miniconda3/lib/python3.13/site-packages/selenium/webdriver/chromium/webdriver.py", line 66, in __init__
+    super().__init__(command_executor=executor, options=options)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/work/miniconda3/lib/python3.13/site-packages/selenium/webdriver/remote/webdriver.py", line 241, in __init__
+    self.start_session(capabilities)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/Users/work/miniconda3/lib/python3.13/site-packages/undetected_chromedriver/__init__.py", line 724, in start_session
+    super(selenium.webdriver.chrome.webdriver.WebDriver, self).start_session(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        capabilities
+        ^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/work/miniconda3/lib/python3.13/site-packages/selenium/webdriver/remote/webdriver.py", line 329, in start_session
+    response = self.execute(Command.NEW_SESSION, caps)["value"]
+               ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/work/miniconda3/lib/python3.13/site-packages/selenium/webdriver/remote/webdriver.py", line 384, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/Users/work/miniconda3/lib/python3.13/site-packages/selenium/webdriver/remote/errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.SessionNotCreatedException: Message: session not created: cannot connect to chrome at 127.0.0.1:54671
+from unknown error: unable to discover open pages
+Stacktrace:
+0   undetected_chromedriver             0x00000001050e55e8 undetected_chromedriver + 6596072
+1   undetected_chromedriver             0x00000001050dcc9a undetected_chromedriver + 6560922
+2   undetected_chromedriver             0x0000000104b05c3b undetected_chromedriver + 437307
+3   undetected_chromedriver             0x0000000104b45d5c undetected_chromedriver + 699740
+4   undetected_chromedriver             0x0000000104b3b328 undetected_chromedriver + 656168
+5   undetected_chromedriver             0x0000000104b8bbdb undetected_chromedriver + 986075
+6   undetected_chromedriver             0x0000000104b8b2cc undetected_chromedriver + 983756
+7   undetected_chromedriver             0x0000000104b49fc7 undetected_chromedriver + 716743
+8   undetected_chromedriver             0x0000000104b4ac91 undetected_chromedriver + 720017
+9   undetected_chromedriver             0x00000001050a2711 undetected_chromedriver + 6321937
+10  undetected_chromedriver             0x00000001050a6b70 undetected_chromedriver + 6339440
+11  undetected_chromedriver             0x000000010507d2e3 undetected_chromedriver + 6169315
+12  undetected_chromedriver             0x00000001050a75e5 undetected_chromedriver + 6342117
+13  undetected_chromedriver             0x000000010506bf61 undetected_chromedriver + 6098785
+14  undetected_chromedriver             0x00000001050c9b38 undetected_chromedriver + 6482744
+15  undetected_chromedriver             0x00000001050c9cf3 undetected_chromedriver + 6483187
+16  undetected_chromedriver             0x00000001050dc89c undetected_chromedriver + 6559900
+17  libsystem_pthread.dylib             0x00007ff80831f253 _pthread_start + 99
+18  libsystem_pthread.dylib             0x00007ff80831abef thread_start + 15
+
+/Users/work/miniconda3/lib/python3.13/multiprocessing/resource_tracker.py:301: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown: {'/mp-cgctq72u'}
+  warnings.warn(
